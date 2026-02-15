@@ -1,0 +1,107 @@
+:root {
+  --cor0: #AA2B85;
+  --cor1: #972075;
+  --cor3: #841664;
+  --cor4: #710B54;
+  --cor5: #5E0043;
+  --cor6: #41142F;
+  --cor7: #ffffff;
+  --font-android: "Android", cursiva;
+}
+
+body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #fffafc;
+      color: #333;
+    }
+
+    header {
+      background: #e91e63;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+   header > img {
+      width: 200px;
+      height: 250px;
+      padding: 0px;
+   }
+    nav {
+      background: #f06292;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      padding: 10px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+    #paragrafo {
+      --font-android: "Android", cursiva;
+      color: var(--cor8);
+      background-image: linear-gradient(to right, var(--cor3), transparent);
+      margin: 15px 0px;
+      text-align: center;
+      line-height: 2.0em;
+      font-style: italic;
+      letter-spacing: 3px;
+      font-size: 1.3em;
+      border-radius: 20PX;
+    }
+
+    section {
+      padding: 40px;
+      text-align: center;
+    }
+
+    .servicos {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      flex-wrap: wrap;
+    }
+    .imagem_meio {
+      display: flex;
+      justify-content: space-around;
+      height: 600px;
+    }
+    .iframe {
+      padding: 40px 0px ;
+    }
+    .card {
+      background: #ffe4ec;
+      padding: 20px;
+      border-radius: 10px;
+      width: 200px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    .galeria {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 15px;
+    }
+
+    .galeria img {
+      width: 100%;
+      border-radius: 10px;
+    }
+    .imagem_3 {
+      height: 575px;
+    }
+
+    footer {
+      background: #e91e63;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
