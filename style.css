@@ -15,6 +15,7 @@ body {
       padding: 0;
       background: #fffafc;
       color: #333;
+      font-size: 26px;
     }
 
     header {
@@ -24,8 +25,8 @@ body {
       text-align: center;
     }
    header > img {
-      width: 200px;
-      height: 250px;
+      width: 250px;
+      height: 330px;
       padding: 0px;
    }
     nav {
@@ -66,7 +67,7 @@ body {
     .servicos {
       display: flex;
       justify-content: center;
-      gap: 30px;
+      gap: 50px;
       flex-wrap: wrap;
     }
     .imagem_meio {
@@ -83,6 +84,7 @@ body {
       border-radius: 10px;
       width: 200px;
       box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      font-size: 20px;
     }
 
     .galeria {
@@ -96,7 +98,7 @@ body {
       border-radius: 10px;
     }
     .imagem_3 {
-      height: 575px;
+      height: 888px;
     }
 
     footer {
